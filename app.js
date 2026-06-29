@@ -1,7 +1,7 @@
 // // Odd or Even: Take a number from the user and print whether it is odd or even.
 
-// var num = "101"
-// console.log(num)
+// var num2 = prompt("enter your num")
+// console.log(num2)
 
 
 // // Pass or Fail: Check if a student's score is 50 or higher to print "Pass", otherwise print "Fail".
